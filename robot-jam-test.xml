@@ -8,6 +8,15 @@
     <language>en-au</language>
     <itunes:block>yes</itunes:block>
     <item>
+      <title>R2 full-length test: DA Pod 48</title>
+      <description>Building a business that works with your brain, served from Cloudflare R2 to test full-length playback and seeking.</description>
+      <itunes:image href="https://plc-dabc.github.io/plc-podcast-test/test-cover.png"/>
+      <guid isPermaLink="false">plc-podcast-mvp-r2-da48-005</guid>
+      <pubDate>Sat, 28 Nov 2026 12:00:00 GMT</pubDate>
+      <itunes:duration>2816</itunes:duration>
+      <enclosure url="https://pub-f685ce918b484dadbc2d26719d2b0f5e.r2.dev/DA_Pod_48_-_Building_a_business_that_works_with_your_brain.mp3" length="45047265" type="audio/mpeg"/>
+    </item>
+    <item>
       <title>Spoken transcript test</title>
       <description>A spoken test of episode artwork and timed captions.</description>
       <itunes:image href="https://plc-dabc.github.io/plc-podcast-test/test-cover.png"/>
